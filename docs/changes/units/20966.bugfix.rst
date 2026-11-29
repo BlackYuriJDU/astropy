@@ -1,0 +1,4 @@
+The ``imperial`` slug is now derived from the exact pound and standard gravity
+definitions, so ``lbf``, ``kip`` and ``psi`` match their exact values (one
+pound-force is exactly 4.4482216152605 N), and ``hp`` is documented as
+mechanical horsepower.
